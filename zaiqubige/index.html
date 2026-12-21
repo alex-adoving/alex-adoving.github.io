@@ -1,0 +1,1110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>趣笔阁_精品网络小说在线阅读_原创小说平台</title>
+<meta name="description" content="趣笔阁是专注原创网络小说的阅读与创作平台，提供玄幻、都市、言情等精品小说在线阅读、热门榜单推荐与作者投稿服务。">
+<meta name="keywords" content="趣笔阁,网络小说,在线阅读,原创小说,小说平台">
+<meta name="author" content="趣笔阁">
+<meta property="og:title" content="趣笔阁_精品网络小说在线阅读_原创小说平台">
+<meta property="og:description" content="趣笔阁是专注原创网络小说的阅读与创作平台，提供玄幻、都市、言情等精品小说在线阅读与作者投稿服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.qubige.com/">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-dark:#1d3f43;
+  --brand-light:#4f8a8b;
+  --accent:#c9603d;
+  --accent-soft:#e9a08a;
+  --ink:#1c2b2d;
+  --ink-soft:#54686b;
+  --line:#d7e3e2;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,63,67,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem;}
+
+/* 顶栏 */
+.topbar{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eaf3f2;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--brand-dark);
+}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;letter-spacing:.22em;color:var(--ink-soft);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .85rem;font-size:.9rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#e6f0ef;color:var(--brand-dark);}
+.site-nav a.active{background:var(--brand);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.4rem;}
+.search-box input{
+  width:12rem;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;outline:none;transition:border-color .2s,box-shadow .2s;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(79,138,139,.18);}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.5rem 1rem;
+  font-size:.88rem;cursor:pointer;transition:background .25s,transform .2s;
+}
+.search-box button:hover{background:#b04f30;transform:translateY(-1px);}
+
+/* 首屏 */
+.hero{
+  position:relative;
+  color:#f2f8f7;
+  background:linear-gradient(135deg,#16302f 0%,#27565a 55%,#3c7576 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(201,96,61,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem);letter-spacing:.02em;}
+.hero h1 span{color:var(--accent-soft);}
+.hero p{color:#cfe2e1;max-width:34rem;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(201,96,61,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#b5502f;}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#eaf5f4;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats div span{font-size:.8rem;color:#b8d2d1;}
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;
+}
+.hero-card .book{background:rgba(255,255,255,.08);border-radius:10px;padding:.7rem;text-align:center;}
+.hero-card .book img{border-radius:8px;margin:0 auto .5rem;box-shadow:0 6px 18px rgba(0,0,0,.32);}
+.hero-card .book span{font-size:.8rem;color:#d9ecea;display:block;}
+
+/* 通用 section */
+section{padding:3.4rem 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-dark);}
+.section-head h2::after{
+  content:"";display:block;width:3.2rem;height:4px;border-radius:3px;margin-top:.65rem;
+  background:linear-gradient(90deg,var(--accent),var(--brand-light));
+}
+.section-head p{color:var(--ink-soft);}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* 标签筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.84rem;color:var(--ink-soft);margin-bottom:1rem;}
+
+/* 书籍网格 */
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:1.4rem;}
+.book-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(31,63,67,.05);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.book-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.book-cover{position:relative;aspect-ratio:3/4;overflow:hidden;background:#dfeae9;}
+.book-cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.book-card:hover .book-cover img{transform:scale(1.06);}
+.badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(201,96,61,.92);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.book-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.book-body h3{font-size:1.02rem;margin-bottom:.3rem;color:var(--brand-dark);}
+.book-meta{font-size:.78rem;color:var(--ink-soft);margin-bottom:.55rem;}
+.book-body p{font-size:.86rem;color:var(--ink-soft);flex:1;margin-bottom:.8rem;}
+.card-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .78rem;font-size:.8rem;cursor:pointer;
+  transition:all .22s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);background:#f0f7f6;}
+.mini-btn.liked{background:#fdeee9;border-color:var(--accent-soft);color:#b5502f;}
+.mini-btn.saved{background:#e7f2ee;border-color:#9fc8bc;color:#245f4e;}
+
+/* 榜单 */
+.rank-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:1.6rem;}
+.rank-list{display:flex;flex-direction:column;gap:.7rem;}
+.rank-item{
+  display:flex;gap:.9rem;align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.8rem .95rem;transition:transform .22s,box-shadow .22s;
+}
+.rank-item:hover{transform:translateX(4px);box-shadow:var(--shadow);}
+.rank-no{
+  width:2rem;height:2rem;border-radius:8px;display:grid;place-items:center;flex:none;
+  font-weight:800;font-size:.9rem;background:#e6f0ef;color:var(--brand-dark);
+}
+.rank-item:nth-child(1) .rank-no{background:var(--accent);color:#fff;}
+.rank-item:nth-child(2) .rank-no{background:#c98a3d;color:#fff;}
+.rank-item:nth-child(3) .rank-no{background:#7a9e7e;color:#fff;}
+.rank-item img{width:52px;height:70px;object-fit:cover;border-radius:6px;flex:none;}
+.rank-info{min-width:0;}
+.rank-info strong{display:block;font-size:.96rem;color:var(--brand-dark);}
+.rank-info span{font-size:.8rem;color:var(--ink-soft);}
+.side-panel{
+  background:linear-gradient(160deg,#1d3f43,#2f5d62);color:#e6f2f1;
+  border-radius:var(--radius);padding:1.4rem;position:relative;overflow:hidden;
+}
+.side-panel h3{color:#fff;font-size:1.1rem;}
+.side-panel p{font-size:.88rem;color:#c3dad9;}
+.side-panel .topic{
+  background:rgba(255,255,255,.10);border-radius:10px;padding:.65rem .8rem;margin-bottom:.6rem;
+  font-size:.86rem;transition:background .22s;cursor:pointer;
+}
+.side-panel .topic:hover{background:rgba(255,255,255,.2);}
+
+/* 特色解析 */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.feature .icon{
+  width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand-light),var(--brand));color:#fff;font-size:1.3rem;
+  margin-bottom:.9rem;
+}
+.feature h3{font-size:1.05rem;color:var(--brand-dark);}
+.feature p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem;}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.news-card img{aspect-ratio:16/9;object-fit:cover;}
+.news-body{padding:1rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+.news-body time{font-size:.76rem;color:var(--accent);letter-spacing:.05em;}
+.news-body h3{font-size:1rem;margin:.35rem 0 .5rem;color:var(--brand-dark);}
+.news-body p{font-size:.87rem;color:var(--ink-soft);flex:1;}
+.read-more{font-size:.84rem;color:var(--brand);font-weight:600;cursor:pointer;border:0;background:none;padding:0;text-align:left;}
+.read-more:hover{color:var(--accent);}
+
+/* 作者 */
+.author-layout{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.author-list{display:flex;flex-direction:column;gap:.9rem;}
+.author{
+  display:flex;gap:.9rem;align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.85rem;cursor:pointer;transition:border-color .22s,box-shadow .22s;
+  text-align:left;width:100%;
+}
+.author:hover{border-color:var(--brand-light);box-shadow:var(--shadow);}
+.author img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none;}
+.author strong{display:block;color:var(--brand-dark);font-size:.97rem;}
+.author span{font-size:.82rem;color:var(--ink-soft);}
+.submit-box{
+  background:var(--card);border:1px dashed var(--brand-light);border-radius:var(--radius);
+  padding:1.5rem;
+}
+.submit-box h3{color:var(--brand-dark);}
+.submit-box ul li{
+  font-size:.88rem;color:var(--ink-soft);padding-left:1.1rem;position:relative;margin-bottom:.45rem;
+}
+.submit-box ul li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.42rem;height:.42rem;border-radius:50%;
+  background:var(--accent);
+}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:56rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.97rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f1f8f7;}
+.faq-q .sign{color:var(--accent);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease;
+  padding:0 1.1rem;font-size:.9rem;color:var(--ink-soft);
+}
+.faq-item.open .faq-a{max-height:22rem;padding:0 1.1rem 1.05rem;}
+
+/* 页脚 */
+.site-footer{background:#16302f;color:#b9cfce;padding:2.8rem 0 1.4rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-grid li{margin-bottom:.5rem;}
+.copy{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8fadac;
+}
+
+/* 浮动元素 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;opacity:0;
+  pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 8px 20px rgba(31,63,67,.3);z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:rgba(28,43,45,.94);color:#f2f8f7;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.87rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:70;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,32,32,.55);display:none;z-index:80;
+  padding:1.2rem;overflow:auto;
+}
+.modal-mask.show{display:grid;place-items:center;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:30rem;width:100%;padding:1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0;}to{transform:none;opacity:1;}}
+.modal h3{color:var(--brand-dark);}
+.modal p{font-size:.9rem;color:var(--ink-soft);}
+.modal .btn{margin-top:.6rem;}
+.not-found{color:var(--ink-soft);font-size:.9rem;padding:1.2rem 0;display:none;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+  .rank-layout{grid-template-columns:1fr;}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .author-layout{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .site-nav{
+    width:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;
+    border-top:1px solid var(--line);
+  }
+  .site-nav.open{max-height:32rem;}
+  .site-nav ul{flex-direction:column;align-items:stretch;padding:.5rem 0;}
+  .site-nav a{padding:.65rem .8rem;border-radius:10px;}
+  .search-box{width:100%;order:3;margin-bottom:.4rem;}
+  .search-box input{flex:1;width:auto;}
+  .feature-grid{grid-template-columns:1fr;}
+  .book-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem;}
+  .hero-stats{gap:1.1rem;}
+  .hero-card{grid-template-columns:repeat(2,1fr);}
+  section{padding:2.4rem 0;}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem;}
+}
+@media (max-width:420px){
+  .book-grid{grid-template-columns:1fr 1fr;gap:.8rem;}
+  .book-body{padding:.75rem .8rem .95rem;}
+  .hero-card{grid-template-columns:1fr 1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>趣笔阁 · 原创网络小说在线阅读平台</span>
+    <span>每日更新 · 上架章节 12 万+ · 稳定连载</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="趣笔阁首页">
+      <span class="mark">趣</span>
+      <span>趣笔阁<small>QUBIGE</small></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a class="active" href="#top">首页</a></li>
+        <li><a href="#books">书库</a></li>
+        <li><a href="#rank">榜单</a></li>
+        <li><a href="#feature">特色</a></li>
+        <li><a href="#news">资讯</a></li>
+        <li><a href="#authors">作者</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索书名 / 作者 / 题材" aria-label="搜索小说">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>在趣笔阁，遇见<span>值得一口气读完</span>的好故事</h1>
+        <p>趣笔阁聚焦原创网络小说的阅读与创作，覆盖玄幻、都市、言情、悬疑、历史、仙侠六大频道。我们坚持好故事优先、阅读体验优先，用清晰的章节排版、稳定的更新节奏和透明的榜单机制，让每一位读者都能顺畅找到下一本心头好。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">进入书库挑一本</a>
+          <a class="btn btn-ghost" href="#authors">我是作者，想投稿</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3.8 万+</strong><span>在库原创作品</span></div>
+          <div><strong>1.2 万+</strong><span>签约作者</span></div>
+          <div><strong>96%</strong><span>读者续读率</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="本周推荐">
+        <div class="book">
+          <img src="https://picsum.photos/seed/qbg1/240/320" alt="趣笔阁本周推荐玄幻小说《星海铸骨》封面" loading="lazy">
+          <span>星海铸骨</span>
+        </div>
+        <div class="book">
+          <img src="https://picsum.photos/seed/qbg2/240/320" alt="趣笔阁本周推荐都市小说《长夜写字楼》封面" loading="lazy">
+          <span>长夜写字楼</span>
+        </div>
+        <div class="book">
+          <img src="https://picsum.photos/seed/qbg3/240/320" alt="趣笔阁本周推荐言情小说《春风记事簿》封面" loading="lazy">
+          <span>春风记事簿</span>
+        </div>
+        <div class="book">
+          <img src="https://picsum.photos/seed/qbg4/240/320" alt="趣笔阁本周推荐悬疑小说《第七把钥匙》封面" loading="lazy">
+          <span>第七把钥匙</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 书库 -->
+  <section id="books">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>趣笔阁书库：六大题材，按口味慢慢翻</h2>
+        <p>书库按题材分频道，每本书都标注字数、更新状态与读者口碑。点击标签即可筛选，搜索框支持按书名、作者、题材实时过滤。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="题材筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="玄幻">玄幻</button>
+        <button class="chip" data-cat="都市">都市</button>
+        <button class="chip" data-cat="言情">言情</button>
+        <button class="chip" data-cat="悬疑">悬疑</button>
+        <button class="chip" data-cat="历史">历史</button>
+        <button class="chip" data-cat="仙侠">仙侠</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示：全部题材，共 8 部作品。</p>
+
+      <div class="book-grid" id="bookGrid">
+
+        <article class="book-card" data-cat="玄幻" data-title="星海铸骨 陆远山 玄幻">
+          <div class="book-cover">
+            <span class="badge">玄幻</span>
+            <img src="https://picsum.photos/seed/qbg11/400/520" alt="玄幻小说星海铸骨书封与作者陆远山介绍" loading="lazy">
+          </div>
+          <div class="book-body">
+            <h3>星海铸骨</h3>
+            <div class="book-meta">陆远山 · 连载中 · 186 万字</div>
+            <p>少年在废矿深处拾到一截断骨，从此走上重塑经脉、以星火淬体的修行之路。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="1284">♥ 点赞 <b>1284</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="都市" data-title="长夜写字楼 江照野 都市">
+          <div class="book-cover">
+            <span class="badge">都市</span>
+            <img src="https://picsum.photos/seed/qbg12/400/520" alt="都市小说长夜写字楼书封与职场奋斗情节" loading="lazy">
+          </div>
+          <div class="book-body">
+            <h3>长夜写字楼</h3>
+            <div class="book-meta">江照野 · 连载中 · 112 万字</div>
+            <p>创业团队在城南旧楼里熬过一个又一个通宵，等人心散了，也等来一次翻盘机会。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="962">♥ 点赞 <b>962</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="言情" data-title="春风记事簿 乔南 言情">
+          <div class="book-cover">
+            <span class="badge">言情</span>
+            <img src="https://picsum.photos/seed/qbg13/400/520" alt="言情小说春风记事簿书封与青梅重逢故事" loading="lazy">
+          </div>
+          <div class="book-body">
+            <h3>春风记事簿</h3>
+            <div class="book-meta">乔南 · 已完结 · 68 万字</div>
+            <p>一本旧记事簿串起十年光阴，重逢发生在春风把整条街吹暖的那天下午。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="1738">♥ 点赞 <b>1738</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="悬疑" data-title="第七把钥匙 沈砚 悬疑">
+          <div class="book-cover">
+            <span class="badge">悬疑</span>
+            <img src="https://picsum.photos/seed/qbg14/400/520" alt="悬疑小说第七把钥匙书封与旧城迷案" loading="lazy">
+          </div>
+          <div class="book-body">
+            <h3>第七把钥匙</h3>
+            <div class="book-meta">沈砚 · 连载中 · 94 万字</div>
+            <p>旧城改造现场挖出六把铜钥匙，第七把的去向，牵出一桩尘封二十年的失踪案。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="1146">♥ 点赞 <b>1146</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="历史" data-title="漕河旧事 顾青禾 历史">
+          <div class="book-cover">
+            <span class="badge">历史</span>
+            <img src="https://picsum.photos/seed/qbg15/400/520" alt="历史小说漕河旧事书封与运河商帮往事" loading="lazy">
+          </div>
+          <div class="book-body">
+            <h3>漕河旧事</h3>
+            <div class="book-meta">顾青禾 · 连载中 · 143 万字</div>
+            <p>运河上的一条粮船，载着商帮兴衰、盐引案与三代人的选择，逆流而行。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="786">♥ 点赞 <b>786</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="仙侠" data-title="青冥问剑 白祈 仙侠">
+          <div class="book-cover">
+            <span class="badge">仙侠</span>
+            <img src="https://picsum.photos/seed/qbg16/400/520" alt="仙侠小说青冥问剑书封与剑修问道" loading="lazy">
+          </div>
+          <div class="book-body">
+            <h3>青冥问剑</h3>
+            <div class="book-meta">白祈 · 连载中 · 205 万字</div>
+            <p>山门之外的剑冢里，埋着三百年前那场问道之战的答案，也埋着主角的师门。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="1520">♥ 点赞 <b>1520</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="都市" data-title="海岛便利店的夏天 林牧 都市">
+          <div class="book-cover">
+            <span class="badge">都市</span>
+            <img src="https://picsum.photos/seed/qbg17/400/520" alt="都市小说海岛便利店的夏天书封与治愈日常" loading="lazy">
+          </div>
+          <div class="book-body">
+            <h3>海岛便利店的夏天</h3>
+            <div class="book-meta">林牧 · 已完结 · 54 万字</div>
+            <p>一座小岛、一间开到午夜的便利店，收留了所有暂时不想回家的年轻人。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="1105">♥ 点赞 <b>1105</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="玄幻" data-title="铁匠铺的龙语 蔡不归 玄幻">
+          <div class="book-cover">
+            <span class="badge">玄幻</span>
+            <img src="https://picsum.photos/seed/qbg18/400/520" alt="玄幻小说铁匠铺的龙语书封与锻造传奇" loading="lazy">
+          </div>
+          <div class="book-body">
+            <h3>铁匠铺的龙语</h3>
+            <div class="book-meta">蔡不归 · 连载中 · 97 万字</div>
+            <p>锤子落下时，炉火里会传出一句听不懂的龙语，而每一句都对应一件失传兵器。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="895">♥ 点赞 <b>895</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="not-found" id="notFound">没有找到匹配的作品，换个关键词试试，或者切换回“全部”题材。</p>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section id="rank" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>趣笔阁热读榜：读者真的在追的书</h2>
+        <p>榜单依据近七日阅读时长、追更率与完读率综合计算，每周一上午更新，不设付费位置。</p>
+      </div>
+
+      <div class="rank-layout">
+        <div class="rank-list">
+          <article class="rank-item">
+            <span class="rank-no">1</span>
+            <img src="https://picsum.photos/seed/qbg21/120/160" alt="热读榜第一名青冥问剑书封" loading="lazy">
+            <div class="rank-info">
+              <strong>青冥问剑</strong>
+              <span>白祈 · 仙侠 · 周追更 4.2 万</span>
+            </div>
+          </article>
+          <article class="rank-item">
+            <span class="rank-no">2</span>
+            <img src="https://picsum.photos/seed/qbg22/120/160" alt="热读榜第二名春风记事簿书封" loading="lazy">
+            <div class="rank-info">
+              <strong>春风记事簿</strong>
+              <span>乔南 · 言情 · 周追更 3.9 万</span>
+            </div>
+          </article>
+          <article class="rank-item">
+            <span class="rank-no">3</span>
+            <img src="https://picsum.photos/seed/qbg23/120/160" alt="热读榜第三名星海铸骨书封" loading="lazy">
+            <div class="rank-info">
+              <strong>星海铸骨</strong>
+              <span>陆远山 · 玄幻 · 周追更 3.6 万</span>
+            </div>
+          </article>
+          <article class="rank-item">
+            <span class="rank-no">4</span>
+            <img src="https://picsum.photos/seed/qbg24/120/160" alt="热读榜第四名第七把钥匙书封" loading="lazy">
+            <div class="rank-info">
+              <strong>第七把钥匙</strong>
+              <span>沈砚 · 悬疑 · 周追更 3.1 万</span>
+            </div>
+          </article>
+          <article class="rank-item">
+            <span class="rank-no">5</span>
+            <img src="https://picsum.photos/seed/qbg25/120/160" alt="热读榜第五名漕河旧事书封" loading="lazy">
+            <div class="rank-info">
+              <strong>漕河旧事</strong>
+              <span>顾青禾 · 历史 · 周追更 2.8 万</span>
+            </div>
+          </article>
+          <article class="rank-item">
+            <span class="rank-no">6</span>
+            <img src="https://picsum.photos/seed/qbg26/120/160" alt="热读榜第六名长夜写字楼书封" loading="lazy">
+            <div class="rank-info">
+              <strong>长夜写字楼</strong>
+              <span>江照野 · 都市 · 周追更 2.5 万</span>
+            </div>
+          </article>
+        </div>
+
+        <aside class="side-panel">
+          <h3>本周话题</h3>
+          <p>读者最近在聊什么？评论区讨论热度最高的四个话题。</p>
+          <div class="topic"># 完结长篇值得二刷的名场面</div>
+          <div class="topic"># 连载期最怕作者写什么</div>
+          <div class="topic"># 悬疑写到第几章该给线索</div>
+          <div class="topic"># 历史文的地名该怎么考据</div>
+          <p style="margin-top:1rem;font-size:.82rem;">话题每周由读者投票产生，在趣笔阁书评区持续开放讨论。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 特色 -->
+  <section id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>趣笔阁的阅读体验，从细节开始</h2>
+        <p>我们相信，一部好小说需要的不是花哨的功能，而是稳定、清晰、不打扰的阅读环境。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="icon" aria-hidden="true">📖</div>
+          <h3>三档字号与夜间模式</h3>
+          <p>阅读页提供小、中、大三档正文字号，支持跟随系统切换深色背景，夜间长时间阅读时降低亮度对比，减少眼部压力。章末自动记录进度，跨设备可续读。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">🕒</div>
+          <h3>更新预告与追更提醒</h3>
+          <p>作者可在章节末尾公布下一更时间，读者点击「追更」后会在更新当天收到站内提醒。断更超过七日的作品会在书库中标注状态，方便读者判断是否入坑。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">🗂️</div>
+          <h3>清晰的卷宗式目录</h3>
+          <p>长篇小说按卷、按剧情弧分段，目录页支持折叠与搜索，几十万字的作品也能迅速定位到关键章节，跳读与复习都不费劲。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">💬</div>
+          <h3>段评与长评分流</h3>
+          <p>短评只针对段落，长评写给整本书。两种评价各自独立，避免读者被零散吐槽劝退，也让作者更容易看懂读者真正在意的地方。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">🛡️</div>
+          <h3>内容审核与版权备案</h3>
+          <p>趣笔阁所有上架作品都经过人工初审与机器复核，作者需签署原创声明。抄袭举报设有专线，核查后下架并公示处理结果。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">🌱</div>
+          <h3>新人作者扶持通道</h3>
+          <p>前三十万字享受编辑一对一沟通，进入新书榜的作品可获首页推荐位。平台按月结算稿酬，规则公开，不设隐性门槛。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>趣笔阁动态：平台消息与作品解读</h2>
+        <p>在这里可以看到平台规则更新、活动公告，以及编辑对热门作品的拆解点评。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/qbg31/640/360" alt="趣笔阁冬季征文活动官方公告配图" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-12-03">2026-12-03</time>
+            <h3>趣笔阁“深冬十二题”征文开启</h3>
+            <p>面向全体签约与新人作者，共设十二个命题方向，涵盖悬疑、科幻、历史与现实题材。投稿窗口持续至次年一月，获奖作品将进入首页专题推荐。</p>
+            <button class="read-more" data-news="趣笔阁“深冬十二题”征文开启：命题方向包括旧城迷案、远洋航线、职业群像、乡土变迁等十二类，要求单篇三万字以上，可连载。评审分编辑初审、读者投票与终审三轮，结果在一月底公布。">查看详情 →</button>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/qbg32/640/360" alt="趣笔阁阅读器新版字号与夜间模式界面展示" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-26">2026-11-26</time>
+            <h3>阅读页改版：夜间模式与阅读进度云端同步</h3>
+            <p>本次改版重新调整了行距与页边距，移动端默认开启舒适排版。新增阅读进度云端同步，同一账号在不同设备之间可以无缝续读。</p>
+            <button class="read-more" data-news="阅读页改版说明：正文行距统一调整为 1.8 倍，页边距随屏幕宽度自适应；深色模式重新调校灰阶，正文亮度降低约 15%；书签与阅读进度改为云端保存，登录后可跨设备续读。旧版设置将在下一版本中自动迁移。">查看详情 →</button>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/qbg33/640/360" alt="编辑解读仙侠小说青冥问剑的章节结构" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-18">2026-11-18</time>
+            <h3>编辑拆解：《青冥问剑》为何能把读者留住</h3>
+            <p>从开篇三章的悬念设置，到中期剑冢线的信息延迟释放，这部仙侠作品的节奏控制值得细看。编辑团队整理了五个可以借鉴的处理方式。</p>
+            <button class="read-more" data-news="《青冥问剑》结构拆解：第一章即抛出师门消失的疑问，第二章建立主角的行事逻辑，第三章给出第一个可验证的小目标。中期剑冢线采用“先给现象、后给解释”的顺序，每三章释放一条线索，读者追更动力维持在较高水平。">查看详情 →</button>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/qbg34/640/360" alt="趣笔阁原创保护机制与举报处理流程说明配图" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-09">2026-11-09</time>
+            <h3>原创保护升级：举报处理周期缩短至五个工作日</h3>
+            <p>平台重新梳理了抄袭举报流程，读者与作者可通过同一入口提交材料，经核查属实的作品将下架并公示处理结论，同时向权益方反馈结果。</p>
+            <button class="read-more" data-news="原创保护升级：举报入口统一至作品页与作者中心，提交材料包括比对章节、发布时间截图与说明。初审在 48 小时内完成，复杂案件最长五个工作日给出结论。处理结果分为提醒修改、限制更新与下架三种，均在处理完成后向举报人反馈。">查看详情 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者 -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>趣笔阁作者：写作这件事，有人陪你走完全程</h2>
+        <p>点击作者卡片可查看其创作方向与代表作说明。带新人作品同样欢迎，平台提供编辑陪伴式指导。</p>
+      </div>
+
+      <div class="author-layout">
+        <div class="author-list">
+          <button class="author" data-name="陆远山" data-bio="陆远山，玄幻代表作者，擅长从具体器物入手构建修炼体系，《星海铸骨》为其第三部长篇。"
+                  data-works="《星海铸骨》《孤星炉》《边城锻骨记》">
+            <img src="https://picsum.photos/seed/qbg41/120/120" alt="趣笔阁玄幻作者陆远山头像" loading="lazy">
+            <span><strong>陆远山</strong><span>玄幻 · 代表作《星海铸骨》</span></span>
+          </button>
+
+          <button class="author" data-name="乔南" data-bio="乔南，言情作者，偏爱写时间跨度长的青梅与重逢题材，《春风记事簿》是其完结作品。"
+                  data-works="《春风记事簿》《信寄到冬天》《白岸饭店》">
+            <img src="https://picsum.photos/seed/qbg42/120/120" alt="趣笔阁言情作者乔南头像" loading="lazy">
+            <span><strong>乔南</strong><span>言情 · 代表作《春风记事簿》</span></span>
+          </button>
+
+          <button class="author" data-name="沈砚" data-bio="沈砚，悬疑作者，擅长以实物线索串联旧案，注重逻辑自洽与结局回收。"
+                  data-works="《第七把钥匙》《渡口无灯》《九号档案室》">
+            <img src="https://picsum.photos/seed/qbg43/120/120" alt="趣笔阁悬疑作者沈砚头像" loading="lazy">
+            <span><strong>沈砚</strong><span>悬疑 · 代表作《第七把钥匙》</span></span>
+          </button>
+
+          <button class="author" data-name="顾青禾" data-bio="顾青禾，历史作者，长期关注运河商帮与地方志材料，作品细节扎实。"
+                  data-works="《漕河旧事》《盐引记》《南渡长街》">
+            <img src="https://picsum.photos/seed/qbg44/120/120" alt="趣笔阁历史作者顾青禾头像" loading="lazy">
+            <span><strong>顾青禾</strong><span>历史 · 代表作《漕河旧事》</span></span>
+          </button>
+        </div>
+
+        <div class="submit-box">
+          <h3>成为趣笔阁作者，你需要准备什么</h3>
+          <ul>
+            <li>一份三万字左右的作品开头，以及完整的大纲或分卷规划。</li>
+            <li>明确的题材方向：玄幻、都市、言情、悬疑、历史、仙侠任选其一。</li>
+            <li>稳定的更新计划，新书期建议每周不少于三次更新。</li>
+            <li>原创声明，作品未在其他平台发布或已取得相应授权。</li>
+          </ul>
+          <p style="font-size:.88rem;color:var(--ink-soft);">稿件通过初审后，编辑将在五个工作日内联系。签约条件、分成比例与结算周期均在作者中心公开可查。</p>
+          <button class="btn btn-primary" id="openSubmit" type="button">我要投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题：关于阅读、追更与投稿</h2>
+        <p>下面整理了读者与作者最常问到的几个问题，点击即可展开查看。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">趣笔阁的书能免费读吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>趣笔阁大部分作品的前若干章节可免费阅读，后续章节通过章节订阅解锁。平台不定期开放限免专题，限免期间全书或指定章节目录不消耗订阅。新书期作品通常前二十章免费，方便读者判断是否继续追读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">阅读进度会丢吗？换设备怎么续读？<span class="sign">+</span></button>
+          <div class="faq-a"><p>登录同一账号后，阅读进度、书签与书架会自动云端同步。退出登录或更换设备时，系统会在下次打开作品时提示上次停留的章节，确认即可定位。若本地缓存被清理，重新加载章节列表后进度仍可从云端恢复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">怎么判断一本书还在连载？<span class="sign">+</span></button>
+          <div class="faq-a"><p>作品页标题下方会显示更新状态与最近更新时间。连载中的作品标注“连载中”，完结作品标注“已完结”。若作者连续七日未更新，状态旁会出现提醒标记，同时作者中心会收到编辑的跟进沟通。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">新人投稿多久会有结果？<span class="sign">+</span></button>
+          <div class="faq-a"><p>投稿通过初审后，编辑会在五个工作日内通过站内信或预留联系方式联系，给出修改建议或签约意向。未通过初审的稿件同样会收到简要反馈，说明常见问题所在，可以修改后再次投递。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">发现抄袭或侵权怎么举报？<span class="sign">+</span></button>
+          <div class="faq-a"><p>在作品页底部的“举报”入口提交材料，包括比对章节、发布时间截图与简要说明。初审在 48 小时内完成，复杂情况最长五个工作日给出结论。处理结果会向举报人反馈，核实属实的作品将下架并公示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>趣笔阁</h4>
+        <p>专注原创网络小说的阅读与创作平台，覆盖玄幻、都市、言情、悬疑、历史、仙侠六大频道，坚持好故事优先的选品标准。</p>
+      </div>
+      <div>
+        <h4>频道导航</h4>
+        <ul>
+          <li><a href="#books">趣笔阁书库</a></li>
+          <li><a href="#rank">热读榜单</a></li>
+          <li><a href="#feature">阅读体验</a></li>
+          <li><a href="#news">平台动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>作者服务</h4>
+        <ul>
+          <li><a href="#authors">作者中心</a></li>
+          <li><a href="#authors">新人扶持</a></li>
+          <li><a href="#faq">投稿答疑</a></li>
+          <li><a href="#faq">原创保护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li>内容审核与版权备案说明</li>
+          <li>读者反馈与举报通道</li>
+          <li>平台规则与更新公告</li>
+          <li>联系编辑：editor@qubige.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 趣笔阁 QUBIGE · 原创网络小说在线阅读平台</span>
+      <span>本站作品均为作者原创，转载需获授权</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+    <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"趣笔阁",
+  "alternateName":"QUBIGE",
+  "url":"https://www.qubige.com/",
+  "description":"趣笔阁是专注原创网络小说的阅读与创作平台，提供玄幻、都市、言情、悬疑、历史、仙侠等精品小说在线阅读与作者投稿服务。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"趣笔阁",
+    "url":"https://www.qubige.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qubige.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlightNav(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* 题材筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.book-card'));
+  var notFound = document.getElementById('notFound');
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.dataset.cat === currentCat;
+      var kwOk = !kw || card.dataset.title.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    var catLabel = currentCat === 'all' ? '全部题材' : currentCat + '题材';
+    filterNote.textContent = '当前展示：' + catLabel + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '，共 ' + count + ' 部作品。';
+    notFound.style.display = count === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(!cards.some(function(c){ return c.style.display !== 'none'; })){
+      showToast('没有匹配的作品，试试“玄幻”或“悬疑”');
+    } else {
+      document.getElementById('books').scrollIntoView({behavior:'smooth'});
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      b.textContent = liked ? n + 1 : Math.max(n - 1, 0);
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♥ 点赞 ') + '<b>' + b.textContent + '</b>';
+      showToast(liked ? '已为这本作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入书架，登录后可跨设备同步' : '已从书架移除');
+    });
+  });
+
+  /* 资讯展开：弹窗展示详情 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.news-card');
+      openModal(card.querySelector('h3').textContent, '<p>' + btn.dataset.news + '</p>');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  document.querySelectorAll('.author').forEach(function(el){
+    el.addEventListener('click', function(){
+      var html = '<p>' + el.dataset.bio + '</p><p><strong>主要作品：</strong>' + el.dataset.works + '</p>';
+      openModal(el.dataset.name + ' · 作者简介', html);
+    });
+  });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('投稿入口', '<p>趣笔阁欢迎各类原创长篇作品。请准备一份三万字左右的正文开头、完整大纲或分卷规划，以及题材方向说明。</p><p>提交后进入编辑初审，通过初审的稿件将在五个工作日内收到联系。作者中心可查看签约条件、分成比例与结算周期。</p><p>投稿邮箱：editor@qubige.com</p>');
+  });
+
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接（页脚版权文字可点击复制） */
+  var copyEl = document.querySelector('.copy span:last-child');
+  if(copyEl){
+    copyEl.style.cursor = 'pointer';
+    copyEl.title = '点击复制本站链接';
+    copyEl.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给书友'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制，可分享给书友'); }catch(err){ showToast('复制失败，请手动复制地址栏'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
